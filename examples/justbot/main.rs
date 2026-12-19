@@ -25,7 +25,7 @@ use bullet_trainer::{
     run::{DefaultDevice, HostPool, TrainingSchedule, TrainingSteps, train},
 };
 
-const NET_NAME: &str = "1100a16ib-1024ml";
+const NET_NAME: &str = "1235a16ib-1024ml";
 const READ_BUF_MB: usize = 8192;
 const READ_THREADS: usize = 8;
 const MAP_THREADS: u8 = 8;
@@ -189,6 +189,7 @@ fn main() {
             "data/ml-12ksn/983.vf",
             "data/ml-25ksn/1081.vf",
             "data/ml-25ksn/1100.vf",
+            "data/ml-25ksn/1235.vf",
         ],
         READ_BUF_MB,
         READ_THREADS,
@@ -208,6 +209,7 @@ fn main() {
             "data/ml-12ksn/983.vf",
             "data/ml-25ksn/1081.vf",
             "data/ml-25ksn/1100.vf",
+            "data/ml-25ksn/1235.vf",
         ],
         READ_BUF_MB,
         READ_THREADS,
